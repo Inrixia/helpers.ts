@@ -102,7 +102,7 @@ pnpm build              # clean build into dist/
 
 CI runs lint, build, and `pnpm test:coverage:ci` on every pull request and every push to `master` (`.github/workflows/ci.yml`), posting a sticky PR comment with coverage diffs against `master` via `.github/workflows/coverage-comment.yml`. On successful pushes to `master`, it regenerates the coverage and test badges in `.github/badges/` and auto-raises any improved coverage floors in `.github/coverage-thresholds.json`.
 
-See [`AGENTS.md`](./AGENTS.md) for repo conventions, module/import rules, and the vendored agent skills under `.agents/skills/` (updated via `pnpm run updateSkills`).
+See [`AGENTS.md`](./AGENTS.md) for repo conventions, module/import rules, and the vendored agent skills under `.agents/skills/` (updated by the `update-skills` workflow).
 
 ## Contributors
 

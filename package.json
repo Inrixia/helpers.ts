@@ -27,8 +27,7 @@
 		"test:coverage:ci": "vitest run --coverage --reporter=default --reporter=json --outputFile.json=coverage/test-results.json",
 		"lint": "eslint .",
 		"lint:fix": "eslint . --fix",
-		"format": "prettier --write --end-of-line auto .",
-		"updateSkills": "node .agents/update-skills.mjs"
+		"format": "prettier --write --end-of-line auto ."
 	},
 	"agentSkills": {
 		"source": "Inrixia/.claude",

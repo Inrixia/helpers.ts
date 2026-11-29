@@ -35,6 +35,7 @@
 		"ref": "main",
 		"skills": [
 			"code-design",
+			"code-readability",
 			"review",
 			"typescript",
 			"vitest"

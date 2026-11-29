@@ -4,9 +4,9 @@
 
 ## Skills
 
-`.agents/skills/` holds shared skills vendored from [Inrixia/.claude](https://github.com/Inrixia/.claude) by `pnpm run updateSkills` (list: `agentSkills` in `package.json`). Don't edit them here: change a skill by PR to Inrixia/.claude, then rerun. Read the matching `SKILL.md` before starting; this file wins on conflict.
+`.agents/skills/` holds shared skills vendored from [Inrixia/.claude](https://github.com/Inrixia/.claude) by `pnpm run updateSkills` (list: `agentSkills` in `package.json`). Don't edit them here: change a skill by PR to Inrixia/.claude, then rerun. Before editing code, read `code-design`, `code-readability` and every matching `SKILL.md` below and apply them; before reporting done, re-read your diff against them. This file wins on conflict.
 
-- Writing or refactoring any code: `code-design`
+- Writing or refactoring any code: `code-design`, `code-readability`
 - Editing `.ts`: `typescript`
 - Writing or fixing tests: `vitest`
 - Reviewing, debugging or fixing a bug: `review`
